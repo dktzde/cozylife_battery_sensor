@@ -20,6 +20,7 @@ These rules apply to every session, also to Claude Code on the web.
 - **Language:** everything in the repository is English (code, comments, docs, commits, PR and issue texts). Exception: the UI translations under `custom_components/cozylife_local/translations/` (for example `de.json`) are localized on purpose; keep their keys equal to `strings.json`. Commit messages in the imperative, e.g. `feat(scope): …`, `fix: …`, `docs: …`, `chore: …`, `ci: …`.
 - **No secrets or private data** (tokens, passwords, IP addresses, device IDs, entity IDs) in the repository; use placeholders.
 - **README:** a credit line for Claude Code only after asking the maintainer.
+- **Texts from the upstream:** README, DOCS and the add-on/app Info tab (`<addon>/README.md`) speak for the maintainer and match the current state. Whenever docs are touched, look for first-person statements, motivation, history or examples of earlier authors that do not fit the maintainer (e.g. the original author's reasons) and rewrite or remove them; name earlier authors only in the thanks/history part. Keep it short.
 - **Handover:** keep `STATUS.md` with the current state, next steps, known issues, decisions and key files. Record what runs on the device with date and time, what was checked and what not. Update it after every step.
 
 ## Tests
